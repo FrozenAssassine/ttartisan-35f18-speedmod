@@ -1,0 +1,5 @@
+*.bin
+*.raw
+*.elf
+mod/
+__pycache__/
